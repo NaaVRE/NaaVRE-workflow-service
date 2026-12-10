@@ -66,8 +66,7 @@
             "kernel": "ipython",
             "source_url": null,
             "is_draft": false,
-            "next_version": null,
-            "template_format": "v2"
+            "next_version": null
           }
         },
         "size": {
