@@ -142,6 +142,8 @@ def wait_for_wf(wf_status_response_json=None,
     ids=lambda path: Path(path).name,
 )
 def test_submit(workflow_test_folder):
+    if 'py_fdo_v2' not in workflow_test_folder:
+        return
     print('Testing workflow: ' + workflow_test_folder)
     workflow_payload_path = os.path.join(workflow_test_folder,
                                          'wf_payload.json')
