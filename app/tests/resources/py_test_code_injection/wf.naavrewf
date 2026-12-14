@@ -129,7 +129,7 @@
             "created": "2026-07-24T13:52:07.974353Z",
             "modified": "2026-07-24T13:52:08.915045Z",
             "version": 1,
-            "template_format": "v1",
+
             "container_image": "ghcr.io/naavre/naavre-cells-vl-tests/s1-fetch-weather-user:23c5248",
             "kernel": "ipython",
             "source_url": "https://github.com/thomas-brn/cells-vl-thomas-dev/tree/800f66e8ed3f2efae46b20746167dd8e61cc79b8/s1-fetch-weather-user",
@@ -485,7 +485,7 @@
             "created": "2026-07-27T08:43:29.051197Z",
             "modified": "2026-07-27T08:43:29.296329Z",
             "version": 2,
-            "template_format": "v1",
+
             "container_image": "ghcr.io/thomas-brn/cells-vl-thomas-dev/s2-weather-widget-user:257dc48",
             "kernel": "ipython",
             "source_url": "https://github.com/thomas-brn/cells-vl-thomas-dev/tree/5756aee41dfd25aa7ec967f0ed7a9ecf6ab95662/s2-weather-widget-user",
