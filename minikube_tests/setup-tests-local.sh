@@ -190,11 +190,9 @@ deploy_naavre(){
       yq -i '(.dependencies[] | select(.name == strenv(DEP_NAME) ) | .version) = strenv(DEP_VERSION)' naavre/Chart.yaml
     done < <(yq -r '.dependencies[] | [.name, .version] | @tsv' "$EXTRA_CHART_FILE")
   fi
-  cd naavre && helm dependency update && cd ../
   # Add the third-party Helm repos
-  if [ "$DEPLOY_NAAAVRE" == "true" ]; then
-    ./deploy.sh repo-add
-  fi
+  ./deploy.sh repo-add
+  ./deploy.sh dependency-update
   # Read CELL_GITHUB_TOKEN from dev.env if it exists
   if [ -f "../dev.env" ]; then
     source ../dev.env
