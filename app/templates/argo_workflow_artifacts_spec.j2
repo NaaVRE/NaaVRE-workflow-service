@@ -55,10 +55,11 @@ templates:
         - name: {{ parameter.name }}
           value: {{ parameter.value }}
         {% endif %}
-      {% if parameter.withParam is defined and title == parameter.to_task %}
-      withParam: {{ parameter.withParam }}
-      {% endif %}
         {% endfor %}
+      {% for parameter in node.properties.parameters
+               if parameter.withParam is defined and title == parameter.to_task %}
+      withParam: {{ parameter.withParam }}
+      {% endfor %}
       {% endif %}
     {% endfor %}
 {% for node in nodes.values() %}
