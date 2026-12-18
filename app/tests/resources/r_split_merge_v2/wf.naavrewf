@@ -1,16 +1,252 @@
 {
   "chart": {
     "offset": {
-      "x": 57.33,
-      "y": 183.64
+      "x": 380.3,
+      "y": 200.1
     },
-    "scale": 0.765,
+    "scale": 0.25,
     "nodes": {
-      "32872f7c-95ec-49b5-b0c1-b9a48813ebd8": {
-        "id": "32872f7c-95ec-49b5-b0c1-b9a48813ebd8",
+      "a84fcadf-1fe4-4492-b5e0-0df84e4cc771": {
+        "id": "a84fcadf-1fe4-4492-b5e0-0df84e4cc771",
         "position": {
-          "x": 704.8845103145424,
-          "y": 183.47712418300657
+          "x": 1458.7535176918927,
+          "y": 302.5774240231549
+        },
+        "orientation": 0,
+        "type": "workflow-cell",
+        "ports": {
+          "new_lines": {
+            "id": "new_lines",
+            "type": "left",
+            "properties": {
+              "color": "#481f93",
+              "parentNodeType": "workflow-cell"
+            },
+            "position": {
+              "x": -2,
+              "y": 30
+            }
+          }
+        },
+        "properties": {
+          "cell": {
+            "url": "https://naavre-dev.minikube.test/naavre-catalogue-service/workflow-cells/776bf25e-4877-49ec-95d9-397cf5e9ea8c/",
+            "owner": "user",
+            "virtual_lab": "openlab",
+            "shared_with_scopes": [],
+            "shared_with_users": [],
+            "versions": [
+              {
+                "version": 1,
+                "url": "https://naavre-dev.minikube.test/naavre-catalogue-service/workflow-cells/776bf25e-4877-49ec-95d9-397cf5e9ea8c/"
+              }
+            ],
+            "base_container_image": {
+              "build": "ghcr.io/naavre/flavors/naavre-fl-vanilla-cell-build:v0.3.30",
+              "runtime": "ghcr.io/naavre/flavors/naavre-fl-vanilla-cell-runtime:v0.3.30"
+            },
+            "containerization_job": {
+              "html_url": "https://github.com/NaaVRE/cells-vl-tests/actions/runs/49311987985/job/151731800605",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            "dependencies": [],
+            "inputs": [
+              {
+                "name": "new_lines",
+                "type": "list"
+              }
+            ],
+            "outputs": [],
+            "confs": [],
+            "params": [],
+            "secrets": [],
+            "title": "assert-new-lines-user",
+            "description": "assert-new-lines-user",
+            "created": "2026-12-14T14:41:29.719734Z",
+            "modified": "2026-12-14T14:43:27.940266Z",
+            "version": 1,
+            "template_format": "v2",
+            "container_image": "ghcr.io/naavre/naavre-cells-vl-tests/assert-new-lines-user:7361981",
+            "containerization_workflow_id": "5c822d3c-7f48-4d0b-98e2-535c1eac1bc6",
+            "kernel": "IRkernel",
+            "source_url": "https://github.com/NaaVRE/cells-vl-tests/tree/23f4fc74d34194054e906c5bc47094a5fa3b878b/assert-new-lines-user",
+            "is_draft": false
+          }
+        },
+        "size": {
+          "width": 251,
+          "height": 61
+        }
+      },
+      "718154f1-44a2-452d-8e05-6f8fc9ab6818": {
+        "id": "718154f1-44a2-452d-8e05-6f8fc9ab6818",
+        "position": {
+          "x": 823.3526584829503,
+          "y": 249.1519536903039
+        },
+        "orientation": 0,
+        "type": "workflow-cell",
+        "ports": {
+          "str_list": {
+            "id": "str_list",
+            "type": "left",
+            "properties": {
+              "color": "#931f67",
+              "parentNodeType": "workflow-cell"
+            },
+            "position": {
+              "x": -2,
+              "y": 30
+            }
+          },
+          "new_lines": {
+            "id": "new_lines",
+            "type": "right",
+            "properties": {
+              "color": "#481f93",
+              "parentNodeType": "workflow-cell"
+            },
+            "position": {
+              "x": 252,
+              "y": 30
+            }
+          }
+        },
+        "properties": {
+          "cell": {
+            "url": "https://naavre-dev.minikube.test/naavre-catalogue-service/workflow-cells/dcec7b61-341a-4622-96ff-d351cfc74b23/",
+            "owner": "user",
+            "virtual_lab": "openlab",
+            "shared_with_scopes": [],
+            "shared_with_users": [],
+            "versions": [
+              {
+                "version": 1,
+                "url": "https://naavre-dev.minikube.test/naavre-catalogue-service/workflow-cells/dcec7b61-341a-4622-96ff-d351cfc74b23/"
+              }
+            ],
+            "base_container_image": {
+              "build": "ghcr.io/naavre/flavors/naavre-fl-vanilla-cell-build:v0.3.30",
+              "runtime": "ghcr.io/naavre/flavors/naavre-fl-vanilla-cell-runtime:v0.3.30"
+            },
+            "containerization_job": {
+              "html_url": "https://github.com/NaaVRE/cells-vl-tests/actions/runs/49311736150/job/151730933083",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            "dependencies": [],
+            "inputs": [
+              {
+                "name": "str_list",
+                "type": "list"
+              }
+            ],
+            "outputs": [
+              {
+                "name": "new_lines",
+                "type": "list"
+              }
+            ],
+            "confs": [],
+            "params": [],
+            "secrets": [],
+            "title": "str-parallel-processing-r-user",
+            "description": "str-parallel-processing-r-user",
+            "created": "2026-12-14T14:40:19.044119Z",
+            "modified": "2026-12-14T14:42:15.767777Z",
+            "version": 1,
+            "template_format": "v2",
+            "container_image": "ghcr.io/naavre/naavre-cells-vl-tests/str-parallel-processing-r-user:de411d6",
+            "containerization_workflow_id": "3d1f69f0-0776-4ff6-9a86-7cd0e6e5c08d",
+            "kernel": "IRkernel",
+            "source_url": "https://github.com/NaaVRE/cells-vl-tests/tree/ab1f8efc020bb81dcc642ff5588d062771842ee0/str-parallel-processing-r-user",
+            "is_draft": false
+          }
+        },
+        "size": {
+          "width": 251,
+          "height": 61
+        }
+      },
+      "b1434f54-a799-4276-9fed-ac1f31d420f7": {
+        "id": "b1434f54-a799-4276-9fed-ac1f31d420f7",
+        "position": {
+          "x": 0,
+          "y": 270.1476121562953
+        },
+        "orientation": 0,
+        "type": "workflow-cell",
+        "ports": {
+          "str_list": {
+            "id": "str_list",
+            "type": "right",
+            "properties": {
+              "color": "#931f67",
+              "parentNodeType": "workflow-cell"
+            },
+            "position": {
+              "x": 252,
+              "y": 30
+            }
+          }
+        },
+        "properties": {
+          "cell": {
+            "url": "https://naavre-dev.minikube.test/naavre-catalogue-service/workflow-cells/8ebbc435-6402-4ba2-9332-163bf61833e0/",
+            "owner": "user",
+            "virtual_lab": "openlab",
+            "shared_with_scopes": [],
+            "shared_with_users": [],
+            "versions": [
+              {
+                "version": 1,
+                "url": "https://naavre-dev.minikube.test/naavre-catalogue-service/workflow-cells/8ebbc435-6402-4ba2-9332-163bf61833e0/"
+              }
+            ],
+            "base_container_image": {
+              "build": "ghcr.io/naavre/flavors/naavre-fl-vanilla-cell-build:v0.3.30",
+              "runtime": "ghcr.io/naavre/flavors/naavre-fl-vanilla-cell-runtime:v0.3.30"
+            },
+            "containerization_job": {
+              "html_url": "https://github.com/NaaVRE/cells-vl-tests/actions/runs/49311296653/job/151729327854",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            "dependencies": [],
+            "inputs": [],
+            "outputs": [
+              {
+                "name": "str_list",
+                "type": "list"
+              }
+            ],
+            "confs": [],
+            "params": [],
+            "secrets": [],
+            "title": "input-list-r-user",
+            "description": "input-list-r-user",
+            "created": "2026-12-14T14:38:10.385050Z",
+            "modified": "2026-12-14T14:39:47.835429Z",
+            "version": 1,
+            "template_format": "v2",
+            "container_image": "ghcr.io/naavre/naavre-cells-vl-tests/input-list-r-user:bcd558c",
+            "containerization_workflow_id": "55842169-013f-4993-beb0-de4262d1be5a",
+            "kernel": "IRkernel",
+            "source_url": "https://github.com/NaaVRE/cells-vl-tests/tree/c41c67a870282780226ed83797e03fa47658d334/input-list-r-user",
+            "is_draft": false
+          }
+        },
+        "size": {
+          "width": 251,
+          "height": 61
+        }
+      },
+      "77b4e13b-290d-41ab-9705-67c2e7d8315f": {
+        "id": "77b4e13b-290d-41ab-9705-67c2e7d8315f",
+        "position": {
+          "x": 437.78339532951213,
+          "y": 259.69849246231166
         },
         "orientation": 0,
         "type": "splitter",
@@ -73,22 +309,22 @@
               {
                 "name": "param_max_branches",
                 "type": "int",
-                "default_value": "3"
+                "default_value": ""
               }
             ],
             "secrets": []
           }
         },
         "size": {
-          "width": 202,
+          "width": 201,
           "height": 61
         }
       },
-      "d90043f2-fa21-4a5e-83ac-2da385d85945": {
-        "id": "d90043f2-fa21-4a5e-83ac-2da385d85945",
+      "83231755-07e7-4d27-9389-7e9ed24a95bf": {
+        "id": "83231755-07e7-4d27-9389-7e9ed24a95bf",
         "position": {
-          "x": 1325.7995429942812,
-          "y": 184.78431372549025
+          "x": 1161.401485781773,
+          "y": 271.4237855946397
         },
         "orientation": 0,
         "type": "merger",
@@ -152,293 +388,53 @@
           }
         },
         "size": {
-          "width": 202,
-          "height": 61
-        }
-      },
-      "b52f94e7-f63d-4c74-bc56-551b13f608ff": {
-        "id": "b52f94e7-f63d-4c74-bc56-551b13f608ff",
-        "position": {
-          "x": 269.6121738408905,
-          "y": 173.01960784313735
-        },
-        "orientation": 0,
-        "type": "workflow-cell",
-        "ports": {
-          "str_list": {
-            "id": "str_list",
-            "type": "right",
-            "properties": {
-              "color": "#931f67",
-              "parentNodeType": "workflow-cell"
-            },
-            "position": {
-              "x": 252,
-              "y": 30
-            }
-          }
-        },
-        "properties": {
-          "cell": {
-            "url": "https://naavre-dev.minikube.test/naavre-catalogue-service/workflow-cells/2223f730-f905-486b-b7b0-b0f724f546ee/",
-            "owner": "user",
-            "virtual_lab": "openlab",
-            "shared_with_scopes": [],
-            "shared_with_users": [],
-            "versions": [
-              {
-                "version": 1,
-                "url": "https://naavre-dev.minikube.test/naavre-catalogue-service/workflow-cells/2223f730-f905-486b-b7b0-b0f724f546ee/"
-              }
-            ],
-            "base_container_image": {
-              "build": "ghcr.io/naavre/flavors/naavre-fl-vanilla-cell-build:v0.3.29",
-              "runtime": "ghcr.io/naavre/flavors/naavre-fl-vanilla-cell-runtime:v0.3.29"
-            },
-            "containerization_job": {
-              "html_url": "https://github.com/NaaVRE/cells-vl-tests/actions/runs/45149796226/job/137608084602",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            "dependencies": [],
-            "inputs": [],
-            "outputs": [
-              {
-                "name": "str_list",
-                "type": "list"
-              }
-            ],
-            "confs": [],
-            "params": [],
-            "secrets": [],
-            "title": "input-list-r-user",
-            "description": "input-list-r-user",
-            "created": "2026-11-23T09:44:46.838065Z",
-            "modified": "2026-11-23T09:49:17.049649Z",
-            "version": 1,
-            "template_format": "v2",
-            "container_image": "ghcr.io/naavre/naavre-cells-vl-tests/input-list-r-user:8a56658",
-            "containerization_workflow_id": "dede3a02-0bb8-48dc-85ab-1f61ffdb061a",
-            "kernel": "IRkernel",
-            "source_url": "https://github.com/NaaVRE/cells-vl-tests/tree/9e3f51ee080c14330bc7eddf1947029f4d232055/input-list-r-user",
-            "is_draft": false
-          }
-        },
-        "size": {
-          "width": 252,
-          "height": 61
-        }
-      },
-      "cf091e81-de49-4404-8131-7ff4be6a1e87": {
-        "id": "cf091e81-de49-4404-8131-7ff4be6a1e87",
-        "position": {
-          "x": 962.4226313572295,
-          "y": 179.55555555555563
-        },
-        "orientation": 0,
-        "type": "workflow-cell",
-        "ports": {
-          "str_list": {
-            "id": "str_list",
-            "type": "left",
-            "properties": {
-              "color": "#931f67",
-              "parentNodeType": "workflow-cell"
-            },
-            "position": {
-              "x": -2,
-              "y": 30
-            }
-          },
-          "new_lines": {
-            "id": "new_lines",
-            "type": "right",
-            "properties": {
-              "color": "#481f93",
-              "parentNodeType": "workflow-cell"
-            },
-            "position": {
-              "x": 252,
-              "y": 30
-            }
-          }
-        },
-        "properties": {
-          "cell": {
-            "url": "https://naavre-dev.minikube.test/naavre-catalogue-service/workflow-cells/843320b7-158f-43d2-8dd3-fcc287bfdbbf/",
-            "owner": "user",
-            "virtual_lab": "openlab",
-            "shared_with_scopes": [],
-            "shared_with_users": [],
-            "versions": [
-              {
-                "version": 1,
-                "url": "https://naavre-dev.minikube.test/naavre-catalogue-service/workflow-cells/843320b7-158f-43d2-8dd3-fcc287bfdbbf/"
-              }
-            ],
-            "base_container_image": {
-              "build": "ghcr.io/naavre/flavors/naavre-fl-vanilla-cell-build:v0.3.29",
-              "runtime": "ghcr.io/naavre/flavors/naavre-fl-vanilla-cell-runtime:v0.3.29"
-            },
-            "containerization_job": {
-              "html_url": "https://github.com/NaaVRE/cells-vl-tests/actions/runs/45149823553/job/137608172608",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            "dependencies": [],
-            "inputs": [
-              {
-                "name": "str_list",
-                "type": "list"
-              }
-            ],
-            "outputs": [
-              {
-                "name": "new_lines",
-                "type": "list"
-              }
-            ],
-            "confs": [],
-            "params": [],
-            "secrets": [],
-            "title": "str-parallel-processing-r-user",
-            "description": "str-parallel-processing-r-user",
-            "created": "2026-11-23T09:44:58.208522Z",
-            "modified": "2026-11-23T09:46:33.302393Z",
-            "version": 1,
-            "template_format": "v2",
-            "container_image": "ghcr.io/naavre/naavre-cells-vl-tests/str-parallel-processing-r-user:98a3bef",
-            "containerization_workflow_id": "1f801c46-755c-4e7e-91cd-696194d1dd1a",
-            "kernel": "IRkernel",
-            "source_url": "https://github.com/NaaVRE/cells-vl-tests/tree/e48eee64cf735e499fddf7c06c49c968035d2771/str-parallel-processing-r-user",
-            "is_draft": false
-          }
-        },
-        "size": {
-          "width": 252,
-          "height": 61
-        }
-      },
-      "a1fc41fb-6986-4950-9abc-6ffd35ff085c": {
-        "id": "a1fc41fb-6986-4950-9abc-6ffd35ff085c",
-        "position": {
-          "x": 1668.3049842984062,
-          "y": 178.24836601307192
-        },
-        "orientation": 0,
-        "type": "workflow-cell",
-        "ports": {
-          "new_lines": {
-            "id": "new_lines",
-            "type": "left",
-            "properties": {
-              "color": "#481f93",
-              "parentNodeType": "workflow-cell"
-            },
-            "position": {
-              "x": -2,
-              "y": 30
-            }
-          }
-        },
-        "properties": {
-          "cell": {
-            "url": "https://naavre-dev.minikube.test/naavre-catalogue-service/workflow-cells/c6c8e3d5-db19-4b1f-a6c1-631f0b8406f0/",
-            "owner": "user",
-            "virtual_lab": "openlab",
-            "shared_with_scopes": [],
-            "shared_with_users": [],
-            "versions": [
-              {
-                "version": 1,
-                "url": "https://naavre-dev.minikube.test/naavre-catalogue-service/workflow-cells/c6c8e3d5-db19-4b1f-a6c1-631f0b8406f0/"
-              },
-              {
-                "version": 2,
-                "url": "https://naavre-dev.minikube.test/naavre-catalogue-service/workflow-cells/9d06a6ec-c994-48e6-b657-4d2c53cbf369/"
-              }
-            ],
-            "base_container_image": {
-              "build": "ghcr.io/naavre/flavors/naavre-fl-vanilla-cell-build:v0.3.29",
-              "runtime": "ghcr.io/naavre/flavors/naavre-fl-vanilla-cell-runtime:v0.3.29"
-            },
-            "containerization_job": {
-              "html_url": "https://github.com/NaaVRE/cells-vl-tests/actions/runs/45149467810/job/137606952300",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            "dependencies": [],
-            "inputs": [
-              {
-                "name": "new_lines",
-                "type": "list"
-              }
-            ],
-            "outputs": [],
-            "confs": [],
-            "params": [],
-            "secrets": [],
-            "title": "assert-new-lines-r-user",
-            "description": "assert-new-lines-r-user",
-            "created": "2026-11-23T09:42:26.785113Z",
-            "modified": "2026-11-23T09:46:12.613690Z",
-            "version": 1,
-            "template_format": "v2",
-            "container_image": "ghcr.io/naavre/naavre-cells-vl-tests/assert-new-lines-r-user:f1791ee",
-            "containerization_workflow_id": "87d11191-167b-411d-bc5c-12282d2fe7b5",
-            "kernel": "IRkernel",
-            "source_url": "https://github.com/NaaVRE/cells-vl-tests/tree/0968c7c5a087de320bc1df41e5d36838d841eb97/assert-new-lines-r-user",
-            "is_draft": false
-          }
-        },
-        "size": {
-          "width": 252,
+          "width": 201,
           "height": 61
         }
       }
     },
     "links": {
-      "2b873689-59cb-444e-8e89-b432f1b214f4": {
-        "id": "2b873689-59cb-444e-8e89-b432f1b214f4",
+      "060409b6-f792-4e3b-ba1c-f6e54627ef19": {
+        "id": "060409b6-f792-4e3b-ba1c-f6e54627ef19",
         "from": {
-          "nodeId": "b52f94e7-f63d-4c74-bc56-551b13f608ff",
+          "nodeId": "b1434f54-a799-4276-9fed-ac1f31d420f7",
           "portId": "str_list"
         },
         "to": {
-          "nodeId": "32872f7c-95ec-49b5-b0c1-b9a48813ebd8",
+          "nodeId": "77b4e13b-290d-41ab-9705-67c2e7d8315f",
           "portId": "splitter_source"
         }
       },
-      "8664a36b-86b0-48ea-84e8-d800484cc57a": {
-        "id": "8664a36b-86b0-48ea-84e8-d800484cc57a",
+      "c68c7f74-6005-435f-a605-793d0c72b343": {
+        "id": "c68c7f74-6005-435f-a605-793d0c72b343",
         "from": {
-          "nodeId": "32872f7c-95ec-49b5-b0c1-b9a48813ebd8",
+          "nodeId": "77b4e13b-290d-41ab-9705-67c2e7d8315f",
           "portId": "splitter_target"
         },
         "to": {
-          "nodeId": "cf091e81-de49-4404-8131-7ff4be6a1e87",
+          "nodeId": "718154f1-44a2-452d-8e05-6f8fc9ab6818",
           "portId": "str_list"
         }
       },
-      "716ae0ca-918a-423b-bbe7-c90f1ead413e": {
-        "id": "716ae0ca-918a-423b-bbe7-c90f1ead413e",
+      "525f65ed-af18-4d70-ae17-c536f1e5ebe0": {
+        "id": "525f65ed-af18-4d70-ae17-c536f1e5ebe0",
         "from": {
-          "nodeId": "cf091e81-de49-4404-8131-7ff4be6a1e87",
+          "nodeId": "718154f1-44a2-452d-8e05-6f8fc9ab6818",
           "portId": "new_lines"
         },
         "to": {
-          "nodeId": "d90043f2-fa21-4a5e-83ac-2da385d85945",
+          "nodeId": "83231755-07e7-4d27-9389-7e9ed24a95bf",
           "portId": "merger_source"
         }
       },
-      "a282d241-3003-4b1b-ba72-c1d7028b229a": {
-        "id": "a282d241-3003-4b1b-ba72-c1d7028b229a",
+      "a4dada9d-954f-429c-9c14-d71530fd8903": {
+        "id": "a4dada9d-954f-429c-9c14-d71530fd8903",
         "from": {
-          "nodeId": "d90043f2-fa21-4a5e-83ac-2da385d85945",
+          "nodeId": "83231755-07e7-4d27-9389-7e9ed24a95bf",
           "portId": "merger_target"
         },
         "to": {
-          "nodeId": "a1fc41fb-6986-4950-9abc-6ffd35ff085c",
+          "nodeId": "a84fcadf-1fe4-4492-b5e0-0df84e4cc771",
           "portId": "new_lines"
         }
       }
@@ -447,9 +443,6 @@
       "params": []
     },
     "selected": {},
-    "hovered": {},
-    "metadata": {
-      "version": "1.1"
-    }
+    "hovered": {}
   }
 }

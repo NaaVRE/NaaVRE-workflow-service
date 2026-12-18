@@ -167,3 +167,4 @@ cython_debug/
 /auth_token.txt
 /dev.env
 /dev-setup.env
+/minikube_tests/setup-tests.sh
