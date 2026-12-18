@@ -1,0 +1,21 @@
+{
+  "virtual_lab": "openlab",
+  "naavrewf2": {
+    "nodes": "{wf.naavrewf.chart.nodes}",
+    "links": "{wf.naavrewf.chart.links}"
+  },
+  "params": [
+    {
+      "node_id": "df0793fb-ee03-4f41-b13c-c1160b8e9f67",
+      "name": "param_greeting",
+      "value": "Hello"
+    },
+    {
+      "node_id": "c6755f05-8de6-4ec6-ba71-16d619e1ca76",
+      "name": "param_greeting",
+      "value": "Hello"
+    }
+  ],
+  "secrets": [],
+  "cron_schedule": null
+}

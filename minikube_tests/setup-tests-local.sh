@@ -194,7 +194,6 @@ deploy_naavre(){
       yq -i '(.dependencies[] | select(.name == strenv(DEP_NAME) ) | .version) = strenv(DEP_VERSION)' naavre/Chart.yaml
     done < <(yq -r '.dependencies[] | [.name, .version] | @tsv' "$EXTRA_CHART_FILE")
   fi
-  cd naavre && helm dependency update && cd ../
   # Add the third-party Helm repos
   if [ "$DEPLOY_NAAAVRE" == "true" ]; then
     # if we are in NaaVRE-helm/naavre go one level up to NaaVRE-helm and run deploy.sh repo-add
