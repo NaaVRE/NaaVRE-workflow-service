@@ -60,7 +60,8 @@
             "kernel": "ipython",
             "source_url": null,
             "is_draft": false,
-            "next_version": null
+            "next_version": null,
+            "template_format": "v2"
           }
         },
         "size": {
@@ -122,7 +123,8 @@
             "kernel": "ipython",
             "source_url": null,
             "is_draft": false,
-            "next_version": null
+            "next_version": null,
+            "template_format": "v2"
           }
         },
         "size": {
@@ -184,7 +186,8 @@
             "kernel": "ipython",
             "source_url": null,
             "is_draft": false,
-            "next_version": null
+            "next_version": null,
+            "template_format": "v2"
           }
         },
         "size": {
@@ -246,7 +249,8 @@
             "kernel": "ipython",
             "source_url": null,
             "is_draft": false,
-            "next_version": null
+            "next_version": null,
+            "template_format": "v2"
           }
         },
         "size": {
@@ -308,7 +312,8 @@
             "kernel": "ipython",
             "source_url": null,
             "is_draft": false,
-            "next_version": null
+            "next_version": null,
+            "template_format": "v2"
           }
         },
         "size": {
@@ -370,7 +375,8 @@
             "kernel": "ipython",
             "source_url": null,
             "is_draft": false,
-            "next_version": null
+            "next_version": null,
+            "template_format": "v2"
           }
         },
         "size": {

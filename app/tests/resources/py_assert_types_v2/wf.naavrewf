@@ -294,8 +294,10 @@
             "container_image": "ghcr.io/naavre/naavre-cells-vl-tests/assert-types-user:4dbd2fc",
             "containerization_workflow_id": "a265659b-9779-43dd-bd72-a3937f686c0b",
             "kernel": "ipython",
-            "source_url": "https://github.com/NaaVRE/cells-vl-tests/tree/7274e7bbe6aa8819188168a8914f58c44bec6449/assert-types-user",
-            "is_draft": false
+            "source_url": null,
+            "is_draft": false,
+            "next_version": null,
+            "template_format": "v2"
           }
         },
         "size": {
@@ -591,8 +593,9 @@
             "container_image": "ghcr.io/naavre/naavre-cells-vl-tests/produce-types-user:2c74d9c",
             "containerization_workflow_id": "d0d80a1c-11c7-4870-8957-6f14215f0501",
             "kernel": "ipython",
-            "source_url": "https://github.com/NaaVRE/cells-vl-tests/tree/283fa4a19b08d7968dd0a40da776a05474de0949/produce-types-user",
-            "is_draft": false
+            "source_url": null,
+            "is_draft": false,
+            "next_version": null
           }
         },
         "size": {
