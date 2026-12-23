@@ -12,5 +12,5 @@ python-slugify~=9.2.0
 httpx==0.28.1
 requests==2.34.2
 packaging==26.3
-cryptography==50.0.2
+cryptography==51.0.1
 croniter==7.0.0
