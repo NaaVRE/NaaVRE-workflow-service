@@ -11,6 +11,7 @@ cachetools==8.0.2
 python-slugify~=9.2.0
 httpx==0.29.0
 requests==2.34.2
+cryptography==51.0.1
 packaging==26.4
 cryptography==50.0.2
 croniter==8.0.0
