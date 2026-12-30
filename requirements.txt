@@ -14,4 +14,4 @@ requests==2.34.2
 cryptography==51.0.1
 packaging==26.4
 cryptography==50.0.2
-croniter==8.0.0
+croniter==8.0.1
