@@ -6,7 +6,7 @@ Jinja2==3.1.6
 pre-commit==4.7.0
 jsonschema==4.26.0
 PyYAML==6.0.5
-pydantic-settings==2.16.3
+pydantic-settings==2.16.4
 cachetools==8.0.2
 python-slugify~=9.2.0
 httpx==0.29.0
